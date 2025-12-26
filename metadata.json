@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Green-Check: Digital Shield",
+  "description": "A powerful AI-driven platform designed to combat misinformation by auditing web content in real-time using advanced Gemini reasoning and search grounding.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
